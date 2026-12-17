@@ -1,0 +1,43 @@
+{
+  "name": "siyuan-quick-note",
+  "author": "Z",
+  "url": "https://github.com/Fly1018/siyuan-quick-note",
+  "version": "0.1.0",
+  "minAppVersion": "3.9.0",
+  "backends": [
+    "all"
+  ],
+  "frontends": [
+    "desktop",
+    "desktop-window",
+    "browser-desktop"
+  ],
+  "disabledInPublish": true,
+  "displayName": {
+    "default": "Quick Note",
+    "zh-CN": "随手记"
+  },
+  "description": {
+    "default": "A quick-note popup: press Alt+Shift+N to open a small floating window, type a note, and save it to a SiYuan document with a timestamp. Drafts are kept if you close without saving.",
+    "zh-CN": "随手记弹窗：按 Alt+Shift+N 呼出小浮窗，记完 Ctrl+Enter 保存并关闭，自动带时间戳追加到指定的「随手记」文档；未保存关闭会保留草稿。"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh-CN": "README.zh-CN.md"
+  },
+  "icon": "icon.png",
+  "preview": "preview.png",
+  "keywords": [
+    "quick note",
+    "memo",
+    "scratchpad",
+    "inbox",
+    "随手记",
+    "速记",
+    "笔记",
+    "siyuan quick note"
+  ],
+  "funding": {
+    "custom": []
+  }
+}

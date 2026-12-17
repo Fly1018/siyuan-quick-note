@@ -1,0 +1,24 @@
+{
+  "name": "siyuan-quick-note",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A quick-note popup for SiYuan (vite + TypeScript)",
+  "author": "Z",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "cross-env NODE_ENV=development VITE_SOURCEMAP=inline vite build --watch",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "build": "node ./scripts/clean.js && cross-env NODE_ENV=production vite build"
+  },
+  "devDependencies": {
+    "@types/node": "^26.4.0",
+    "cross-env": "^10.1.0",
+    "siyuan": "1.2.9",
+    "typescript": "^6.0.3",
+    "vite": "^8.2.4",
+    "vite-plugin-static-copy": "^4.1.1"
+  }
+}
